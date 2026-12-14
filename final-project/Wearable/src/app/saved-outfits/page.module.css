@@ -1,0 +1,332 @@
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.headingGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eyebrow {
+  color: var(--color-text-subtle);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-default);
+}
+
+.headline {
+  color: var(--color-text-primary);
+  font-size: var(--text-display);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-default);
+}
+
+.subheadline {
+  color: var(--color-text-subtle);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-default);
+}
+
+.headerAction {
+  flex-shrink: 0;
+}
+
+.exploreLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-5);
+  border: var(--border-width-thin) solid var(--color-border-secondary-btn);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-canvas);
+  color: var(--color-text-emphasis);
+  font-size: var(--text-base);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-default);
+  white-space: nowrap;
+}
+
+.exploreLink:hover {
+  background-color: var(--color-bg-sidebar);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.countHeading {
+  color: var(--color-text-primary);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-default);
+}
+
+.sortWrapper {
+  position: relative;
+  width: 210px;
+  flex-shrink: 0;
+}
+
+.sortSelect {
+  width: 100%;
+  height: 42px;
+  padding: 0 36px 0 var(--space-4);
+  border: var(--border-width-thin) solid var(--color-border-card);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-canvas);
+  color: var(--color-text-emphasis);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: var(--leading-default);
+  appearance: none;
+  cursor: pointer;
+}
+
+.sortSelect:focus-visible {
+  outline: 2px solid var(--color-brand-olive-grey);
+  outline-offset: 1px;
+}
+
+.sortIcon {
+  position: absolute;
+  top: 50%;
+  right: var(--space-3);
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.footerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.showingText {
+  color: var(--color-text-subtle);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-default);
+}
+
+.viewMoreDesktop {
+  color: var(--color-text-emphasis);
+  font-size: var(--text-md);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-default);
+}
+
+.viewMoreDesktop:hover {
+  text-decoration: underline;
+}
+
+.viewMoreMobile {
+  display: none;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalDialogIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cardWrapper {
+  transition:
+    opacity 220ms ease-out,
+    transform 220ms ease-out;
+}
+
+.cardExiting {
+  opacity: 0;
+  transform: translateY(-6px) scale(0.98);
+  pointer-events: none;
+}
+
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background-color: rgba(31, 31, 31, 0.35);
+  animation: modalFadeIn 200ms ease-out both;
+}
+
+.modalDialog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: min(460px, 100%);
+  padding: var(--space-6);
+  background-color: var(--color-bg-canvas);
+  border: var(--border-width-thin) solid var(--color-border-card);
+  animation: modalDialogIn 240ms ease-out both;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.modalTitle {
+  color: var(--color-text-primary);
+  font-size: var(--text-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-default);
+}
+
+.modalClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--color-text-emphasis);
+  border-radius: var(--radius-sm);
+}
+
+.modalClose:hover:not(:disabled) {
+  background-color: var(--color-bg-sidebar);
+}
+
+.modalClose:focus-visible {
+  outline: 2px solid var(--color-brand-olive-grey);
+  outline-offset: 2px;
+}
+
+.modalBody {
+  color: var(--color-text-muted);
+  font-size: var(--text-base);
+  line-height: var(--leading-default);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.destructiveButton {
+  background-color: var(--color-text-danger);
+  border-color: var(--color-text-danger);
+  color: var(--color-bg-canvas);
+}
+
+.destructiveButton:hover:not(:disabled) {
+  filter: brightness(0.9);
+  background-color: var(--color-text-danger);
+}
+
+.destructiveButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1120px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .pageHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-4);
+  }
+
+  .headline {
+    font-size: 28px;
+  }
+
+  .headerAction,
+  .exploreLink {
+    width: 100%;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+  }
+
+  .sortWrapper {
+    width: 100%;
+  }
+
+  .sortSelect {
+    height: 46px;
+    font-size: var(--text-base);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .footerBar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+  }
+
+  .viewMoreDesktop {
+    display: none;
+  }
+
+  .viewMoreMobile {
+    display: inline-flex;
+  }
+
+  .modalActions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardWrapper,
+  .modalBackdrop,
+  .modalDialog {
+    animation: none;
+    transition: none;
+  }
+
+  .cardExiting {
+    transform: none;
+  }
+}

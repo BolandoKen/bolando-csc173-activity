@@ -1,0 +1,22 @@
+# Local databases
+backend/data/*.db
+backend/data/*.sqlite*
+*.db
+*.sqlite*
+
+# Personal uploads & temporary storage
+backend/storage/images/*
+!backend/storage/images/.gitkeep
+backend/storage/tmp/*
+!backend/storage/tmp/.gitkeep
+
+# Model weights & checkpoints (exclude experimental weights; keep final inference checkpoints)
+ml/models/*.pt
+ml/models/*.pth
+ml/models/*.ckpt
+ml/models/*.safetensors
+ml/models/*.onnx
+ml/models/*.bin
+!ml/models/garment_classifier.pt
+!ml/models/baseline_compatibility_model.pt
+!ml/models/outfit_ranking_model.pt
