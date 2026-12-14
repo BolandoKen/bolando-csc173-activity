@@ -159,7 +159,7 @@ For each candidate, the base score is:
 
 $$S_{base} = 0.6\,\sigma(z_c) + 0.4\,\sigma(z_r)$$
 
-where $z_c$ and $z_r$ are the compatibility and ranking model logits. Both components are retained separately. This score is bounded between 0 and 1 but is not a calibrated probability of user satisfaction.
+where $$z_c$$ and $$z_r$$ are the compatibility and ranking model logits. Both components are retained separately. This score is bounded between 0 and 1 but is not a calibrated probability of user satisfaction.
 
 ### Adaptive Preference Memory
 
