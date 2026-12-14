@@ -6,6 +6,7 @@
 **Application:** Wearable  
 **Repository:** [BolandoKen/wearable](https://github.com/BolandoKen/wearable)
 
+
 [![Python](https://img.shields.io/badge/Python-3.14-blue)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-ML-orange)](https://pytorch.org/) [![Next.js](https://img.shields.io/badge/Next.js-Frontend-black)](https://nextjs.org/) [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)](https://fastapi.tiangolo.com/)
 
 ## Abstract
