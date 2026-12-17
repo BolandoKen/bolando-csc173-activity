@@ -424,4 +424,4 @@ Use the repository's documented Playwright command for full browser integration 
 
 ## GitHub Pages
 
-[View the final project documentation](https://bolandoken.github.io/csc173-activity/final-project/)
+[View the final project documentation](https://bolandoken.github.io/bolando-csc173-activity/final-project/)
