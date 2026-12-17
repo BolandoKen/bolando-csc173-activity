@@ -3,9 +3,6 @@
 *Mindanao State University – Iligan Institute of Technology*  
 **Student:** Jan Atkinson Bolando, 2023-1864  
 **Semester:** AY 2026–2027, Semester 1  
-**Application:** Wearable  
-**Repository:** [BolandoKen/wearable](https://github.com/BolandoKen/wearable)
-
 
 [![Python](https://img.shields.io/badge/Python-3.14-blue)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-ML-orange)](https://pytorch.org/) [![Next.js](https://img.shields.io/badge/Next.js-Frontend-black)](https://nextjs.org/) [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)](https://fastapi.tiangolo.com/)
 
@@ -24,7 +21,7 @@ Choosing compatible outfits from an existing wardrobe can be difficult, particul
 - [Conclusion](#conclusion)
 - [Installation](#installation)
 - [References](#references)
-- [GitHub Pages](#github-pages)
+- [Github Pages](#github-pages)
 
 ## Introduction
 
@@ -279,10 +276,25 @@ The liked outfit's score increased even though its position did not change. The 
 
 The integrated web application provides the same core workflow: upload a garment, review its predicted category, confirm it, generate ranked outfits, save combinations, and like or dislike outfits to influence future rankings. The Preferences page displays previously liked outfits and allows feedback history to be reset.
 
-According to the latest confirmed development report (Phase 4.6), 25 backend pytest tests passed, along with TypeScript, ESLint, production build, and Playwright end-to-end checks. The earlier local/API parity test reported zero numerical difference on the tested 18 combinations and 0.5423 seconds of recommendation latency with cached embeddings. These are implementation test results reported during development, not independent notebook benchmark measurements. The eight-image real wardrobe smoke test achieved 8/8 correct classifications; this small test is not a general accuracy estimate.
+Following backend integration and stabilization, 27 backend pytest tests passed, along with TypeScript, ESLint, production build, and Playwright end-to-end checks. The earlier local/API parity test reported zero numerical difference on the tested 18 combinations and 0.5423 seconds of recommendation latency with cached embeddings. These are implementation test results reported during development, not independent notebook benchmark measurements. The eight-image real wardrobe smoke test achieved 8/8 correct classifications; this small test is not a general accuracy estimate.
 
-<!-- Add current application screenshots and the final recorded demo when available. -->
-**Final web demo video:** Pending recording/link. The images above are actual notebook outputs, not screenshots of the finished web interface.
+#### Web Application Screenshots
+
+![Automatic garment classification](images/screenshots/Classification.png)
+
+*Figure 8. Automatic garment classification with category prediction and confidence score.*
+
+![Outfit recommendations](images/screenshots/Recommendations-Page.png)
+
+*Figure 9. Ranked outfit recommendations generated from the user's wardrobe.*
+
+![Outfit recommendation details](images/screenshots/View_Recommendation-Modal.png)
+
+*Figure 10. Outfit details showing garments, scoring breakdown, and user feedback controls.*
+
+#### Application Demo
+
+[![Watch the Wearable Demo](https://img.youtube.com/vi/bzdukhbaoQ8/maxresdefault.jpg)](https://youtu.be/bzdukhbaoQ8)
 
 ## Discussion
 
@@ -303,7 +315,8 @@ According to the latest confirmed development report (Phase 4.6), 25 backend pyt
 - Exact-hash cleaning does not rule out visually similar near-duplicates. The conservative filtering also reduced ranking training coverage substantially.
 - The application generates only top–bottom–shoe combinations. Other recognized categories are not yet included in generated outfits.
 - Compatibility and preference scores are relative model outputs, not universal judgments of style or calibrated probabilities.
-- Personalization was demonstrated with two simulated feedback interactions on one wardrobe, not a user study. Previously reviewed outfits may recur; exclusion of reviewed combinations was proposed after Phase 4.6 but has not been confirmed in the available progress reports.
+- Personalization was demonstrated with two simulated feedback interactions on one wardrobe, not a user study. Saved and previously rated outfit combinations are excluded during recommendation generation to encourage discovery. This may exhaust the available combinations in smaller wardrobes.
+
 - The current application is a single-user local system without account authentication or production multi-user isolation. The backend reports a 5,000-candidate limit for recommendation generation; larger wardrobes require bounded processing or further search strategies.
 
 ### Insights
@@ -411,7 +424,4 @@ Use the repository's documented Playwright command for full browser integration 
 
 ## GitHub Pages
 
-- [Wearable source repository](https://github.com/BolandoKen/wearable)
-- [CSC173 course final-project page](https://jjmmontemayor.github.io/csc173-1s-2026/final-project/)
-
-GitHub Pages can display documentation and static figures but cannot run the Python inference backend. A public live Wearable deployment and the student's final academic submission page have not been verified; use the local installation for the working demonstration.
+[View the final project documentation](https://bolandoken.github.io/csc173-activity/final-project/)
