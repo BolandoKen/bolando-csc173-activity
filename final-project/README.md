@@ -12,6 +12,7 @@ Choosing compatible outfits from an existing wardrobe can be difficult, particul
 
 ## Table of Contents
 
+- [Final Project Presentation](#final-project-presentation)
 - [Introduction](#introduction)
 - [Related Work](#related-work)
 - [Methodology](#methodology)
@@ -22,6 +23,17 @@ Choosing compatible outfits from an existing wardrobe can be difficult, particul
 - [Installation](#installation)
 - [References](#references)
 - [Github Pages](#github-pages)
+
+## Final Project Presentation
+
+[![Watch the Final Project Presentation](https://img.youtube.com/vi/PncNsrZ0VK8/maxresdefault.jpg)](https://youtu.be/PncNsrZ0VK8)
+
+[Watch the full presentation on YouTube](https://youtu.be/PncNsrZ0VK8)
+
+*Note: The presentation video was completed within the original submission deadline. The video link was added to this repository afterward.*
+
+**Presentation completed:** December 17, 2026  
+**Repository link added:** December 19, 2026
 
 ## Introduction
 
